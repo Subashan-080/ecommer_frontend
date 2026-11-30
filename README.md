@@ -137,7 +137,6 @@ The backend provides authentication, product management, categories, brands, car
 |---|---|
 | `VITE_API_BASE_URL` | Backend API base URL |
 
-Do not commit `.env` files or sensitive credentials to GitHub.
 
 ## Author
 
